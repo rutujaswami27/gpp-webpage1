@@ -1,0 +1,160 @@
+
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+
+header {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: black;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: lightgreen;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+.welcome {
+    text-align: center;
+}
+
+.welcome img {
+    width: 60%;
+    height: auto;
+}
+
+.admission {
+    background-color: lightgreen;
+    padding: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: darkgreen;
+    color: white;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.facilities-list {
+    line-height: 2;
+}
+
+.contact-container {
+    display: flex;
+    gap: 20px;
+}
+
+.contact-info, .contact-form {
+    width: 50%;
+    background-color: #f2f2f2;
+    padding: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 10px;
+    border: none;
+    margin-top: 10px;
+}
+
+.reset-button {
+    background-color: gray;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media screen and (max-width: 600px) {
+    .contact-container {
+        display: block;
+    }
+
+    .contact-info, .contact-form {
+        width: auto;
+        margin-bottom: 10px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
+
+figure {
+    text-align: center;
+}
+
+figcaption {
+    margin-top: 10px;
+    color: darkgreen;
+}
+
+details {
+    background-color: #f2f2f2;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+summary {
+    color: darkgreen;
+    cursor: pointer;
+}
+
+audio {
+    margin: 10px 0;
+}
+
+iframe {
+    max-width: 100%;
+    margin: 10px 0;
+}
+
