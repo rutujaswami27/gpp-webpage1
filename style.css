@@ -798,3 +798,441 @@ iframe {
     line-height: 1.9;
 }
 }
+
+/* ABOUT US PAGE */
+
+.about-page {
+    background-color: white;
+    margin: 30px auto;
+    padding: 35px;
+    max-width: 1100px;
+    border: 1px solid #d5e5d8;
+    border-radius: 8px;
+    line-height: 1.8;
+}
+
+.about-page h1 {
+    color: darkgreen;
+    text-align: center;
+    font-size: 30px;
+    border-bottom: 3px solid #2e6847;
+    padding-bottom: 15px;
+}
+
+.about-page h2 {
+    color: #123d2a;
+    margin-top: 25px;
+    border-left: 4px solid darkgreen;
+    padding-left: 12px;
+}
+
+.about-page p,
+.about-page li {
+    color: #333;
+    font-size: 16px;
+}
+
+.about-page ul {
+    padding-left: 30px;
+}
+
+/* INTERACTIVE FACILITIES PAGE */
+
+.facilities-page {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 35px;
+    background-color: white;
+    border: 1px solid #d5e5d8;
+    border-radius: 10px;
+}
+
+.facilities-page > h2 {
+    text-align: center;
+    font-size: 30px;
+    color: darkgreen;
+}
+
+.facilities-intro {
+    text-align: center;
+    color: #555;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.facility-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.facility-card {
+    border: 1px solid #cbded0;
+    border-radius: 10px;
+    background-color: #f5faf6;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.facility-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 80, 30, 0.15);
+    border-color: darkgreen;
+}
+
+.facility-card summary {
+    cursor: pointer;
+    list-style: none;
+    padding: 22px 15px;
+    text-align: center;
+}
+
+.facility-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.facility-icon {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.facility-card h3 {
+    color: #123d2a;
+    font-size: 17px;
+    margin: 8px 0 15px;
+}
+
+.view-more {
+    color: darkgreen;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.facility-info {
+    padding: 0 18px 20px;
+    border-top: 1px solid #d5e5d8;
+    animation: facilityOpen 0.3s ease;
+}
+
+.facility-info p {
+    color: #444;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.facility-card[open] {
+    background-color: #e8f5e9;
+}
+
+.facility-card[open] .view-more {
+    color: #a33b24;
+}
+
+.facility-card[open] .view-more::after {
+    content: "";
+}
+
+@keyframes facilityOpen {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .facility-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .facility-container {
+        grid-template-columns: 1fr;
+    }
+
+    .facilities-page {
+        padding: 20px;
+        margin: 15px;
+    }
+}
+
+/* INTERACTIVE CONTACT PAGE */
+
+.contact-page {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 35px;
+    background-color: white;
+    border: 1px solid #d5e5d8;
+    border-radius: 10px;
+}
+
+.contact-page > h2 {
+    text-align: center;
+    font-size: 32px;
+    color: darkgreen;
+}
+
+.contact-intro {
+    text-align: center;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* CONTACT CARDS */
+
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 45px;
+}
+
+.contact-card {
+    background-color: #f0f7f1;
+    border: 1px solid #cbded0;
+    border-radius: 10px;
+    padding: 25px 15px;
+    text-align: center;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.contact-card:hover {
+    background-color: #e0f0e3;
+    transform: translateY(-7px);
+    box-shadow: 0 6px 15px rgba(0, 80, 30, 0.15);
+}
+
+.contact-card span {
+    font-size: 35px;
+}
+
+.contact-card h3 {
+    color: #123d2a;
+    margin: 12px 0;
+}
+
+.contact-card p {
+    color: #444;
+    font-size: 14px;
+}
+
+.contact-card small {
+    color: darkgreen;
+    font-weight: bold;
+}
+
+/* ENQUIRY FORM */
+
+.enquiry-section {
+    background-color: #f5f8f5;
+    border: 1px solid #d5e5d8;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 45px;
+}
+
+.enquiry-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.enquiry-heading h2 {
+    color: darkgreen;
+}
+
+.enquiry-heading p {
+    color: #555;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    flex: 1;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: #123d2a;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #b8cdbd;
+    border-radius: 6px;
+    font-family: Arial;
+    font-size: 14px;
+    background-color: white;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border: 2px solid darkgreen;
+    box-shadow: 0 0 5px rgba(0, 100, 0, 0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+#charCount {
+    display: block;
+    text-align: right;
+    color: #666;
+    margin-top: 5px;
+}
+
+.enquiry-section button {
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.enquiry-section button:hover {
+    background-color: #2e6847;
+}
+
+.enquiry-section .reset-button {
+    background-color: #777;
+}
+
+#formResponse {
+    color: darkgreen;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* FAQ SECTION */
+
+.faq-section h2 {
+    color: darkgreen;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.faq-item {
+    border: 1px solid #cbded0;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    background-color: #f5faf6;
+    overflow: hidden;
+}
+
+.faq-item summary {
+    padding: 18px 25px;
+    cursor: pointer;
+    color: #123d2a;
+    font-weight: bold;
+    box-sizing: border-box;
+    text-indent: 0;
+}
+.faq-item summary:hover {
+    background-color: #e5f1e7;
+}
+
+.faq-item p {
+    padding: 0 16px 15px;
+    color: #444;
+    line-height: 1.7;
+}
+.faq-item {
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .contact-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .contact-page {
+        margin: 15px;
+        padding: 20px;
+    }
+
+}
+
+/* General responsive adjustments */
+@media screen and (max-width: 768px) {
+
+    .college-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .college-contact {
+        margin: 10px 0 0;
+        text-align: center;
+    }
+
+    .college-title h1 {
+        font-size: 24px;
+    }
+
+    .college-title h2 {
+        font-size: 18px;
+    }
+
+    .college-logo {
+        width: 110px;
+        height: 110px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #123d2a;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 25px;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background-color: #2e6847;
+    transform: translateY(-5px);
+}
