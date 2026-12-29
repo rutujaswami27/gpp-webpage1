@@ -5,28 +5,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Facilities | Government Polytechnic Pune</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- College Header -->
-    <header class="college-header">
+    <header class="college-header slide-up">
 
         <div class="college-logo">
-            <img src="gpp logo.jpg" alt="Government Polytechnic Pune Logo">
+            <img src="gpp logo.jpg" alt="Government Polytechnic Pune Logo" class="rotate-icon">
         </div>
 
         <div class="college-title">
-            <h1>GOVERNMENT POLYTECHNIC PUNE</h1>
+            <h1 class="fade-in">GOVERNMENT POLYTECHNIC PUNE</h1>
             <p>(An Autonomous Institute of Government of Maharashtra)</p>
             <h2>शासकीय तंत्रनिकेतन, पुणे. (महाराष्ट्र शासनाची स्वायत्त संस्था)</h2>
         </div>
 
-        <div class="college-contact">
+        <div class="college-contact slide-right">
             <p>
                 <span>☎</span>
                 <a href="tel:+912025559200">020-25559200</a>
@@ -45,9 +42,7 @@
 
     </header>
 
-
-    <!-- Navigation Bar -->
-    <nav>
+    <nav class="slide-up">
         <a href="Sample.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="courses.html">Courses</a>
@@ -55,15 +50,13 @@
         <a href="contact.html">Contact</a>
     </nav>
 
-
-    <!-- Main Content -->
     <main>
 
-        <section id="facilities" class="facilities-page">
+        <section id="facilities" class="facilities-page slide-up">
 
-            <h2>Campus Facilities</h2>
+            <h2 class="fade-in">Campus Facilities</h2>
 
-            <p class="facilities-intro">
+            <p class="facilities-intro slide-left">
                 Explore the facilities available at Government Polytechnic Pune
                 that support academic excellence, practical learning and
                 overall student development.
@@ -71,8 +64,7 @@
 
             <div class="facility-container">
 
-                <!-- Library -->
-                <details class="facility-card">
+                <details class="facility-card zoom-in">
                     <summary>
                         <span class="facility-icon">📚</span>
                         <h3>Central Library</h3>
@@ -88,9 +80,7 @@
                     </div>
                 </details>
 
-
-                <!-- Computer Laboratory -->
-                <details class="facility-card">
+                <details class="facility-card zoom-in">
                     <summary>
                         <span class="facility-icon">💻</span>
                         <h3>Computer Laboratories</h3>
@@ -106,9 +96,7 @@
                     </div>
                 </details>
 
-
-                <!-- Science Laboratory -->
-                <details class="facility-card">
+                <details class="facility-card zoom-in">
                     <summary>
                         <span class="facility-icon">🔬</span>
                         <h3>Science Laboratories</h3>
@@ -124,9 +112,7 @@
                     </div>
                 </details>
 
-
-                <!-- Workshops -->
-                <details class="facility-card">
+                <details class="facility-card zoom-in">
                     <summary>
                         <span class="facility-icon">⚙️</span>
                         <h3>Engineering Workshops</h3>
@@ -141,9 +127,7 @@
                     </div>
                 </details>
 
-
-                <!-- Sports -->
-                <details class="facility-card">
+                <details class="facility-card zoom-in">
                     <summary>
                         <span class="facility-icon">🏆</span>
                         <h3>Sports Facilities</h3>
@@ -159,9 +143,7 @@
                     </div>
                 </details>
 
-
-                <!-- Auditorium -->
-                <details class="facility-card">
+                <details class="facility-card zoom-in">
                     <summary>
                         <span class="facility-icon">🎤</span>
                         <h3>Auditorium</h3>
@@ -182,14 +164,11 @@
 
     </main>
 
-
-    <!-- Footer -->
-    <footer class="college-footer">
+    <footer class="college-footer slide-up">
 
         <div class="footer-container">
 
             <div class="footer-column">
-
                 <h3>Quick Help</h3>
 
                 <ul>
@@ -199,18 +178,13 @@
                     <li><a href="facilities.html">Facilities</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
-
             </div>
 
-
             <div class="footer-column">
-
                 <h3>Contact Us</h3>
 
                 <p>☎ 020-25559200</p>
-
                 <p>☎ 020-25559201 (Principal)</p>
-
                 <p>✉ principal@gppune.ac.in</p>
 
                 <p>
@@ -218,11 +192,9 @@
                     University Road, Shivajinagar,
                     Pune-411016, Maharashtra, India.
                 </p>
-
             </div>
 
         </div>
-
 
         <div class="footer-bottom">
             <p>
@@ -232,14 +204,19 @@
         </div>
 
     </footer>
-<button id="backToTop" onclick="scrollToTop()">↑</button>
-<script>
-    function scrollToTop() {
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        });
-    }
-</script>
+
+    <button id="backToTop" onclick="scrollToTop()">
+        <span class="bounce-icon">↑</span>
+    </button>
+
+    <script>
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        }
+    </script>
+
 </body>
 </html>

@@ -11,20 +11,19 @@
 
 <body>
 
-    <!-- College Header -->
-    <header class="college-header">
+    <header class="college-header slide-up">
 
         <div class="college-logo">
-            <img src="gpp logo.jpg" alt="Government Polytechnic Pune Logo">
+            <img src="gpp logo.jpg" alt="Government Polytechnic Pune Logo" class="rotate-icon">
         </div>
 
         <div class="college-title">
-            <h1>GOVERNMENT POLYTECHNIC PUNE</h1>
+            <h1 class="fade-in">GOVERNMENT POLYTECHNIC PUNE</h1>
             <p>(An Autonomous Institute of Government of Maharashtra)</p>
             <h2>शासकीय तंत्रनिकेतन, पुणे. (महाराष्ट्र शासनाची स्वायत्त संस्था)</h2>
         </div>
 
-        <div class="college-contact">
+        <div class="college-contact slide-right">
             <p>☎ <a href="tel:+912025559200">020-25559200</a></p>
             <p>☎ <a href="tel:+912025559201">020-25559201 (Principal)</a></p>
             <p>✉ <a href="mailto:principal@gppune.ac.in">principal@gppune.ac.in</a></p>
@@ -32,8 +31,7 @@
 
     </header>
 
-    <!-- Navigation Bar -->
-    <nav>
+    <nav class="slide-up">
         <a href="Sample.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="courses.html">Courses</a>
@@ -41,48 +39,53 @@
         <a href="contact.html">Contact</a>
     </nav>
 
-    <!-- About Us Section -->
     <main>
 
-        <section class="about-page">
+        <section class="about-page slide-up">
 
-            <h1>About Government Polytechnic Pune</h1>
+            <h1 class="fade-in">About Government Polytechnic Pune</h1>
 
-            <p>
+            <p class="slide-left">
                 Government Polytechnic Pune is an autonomous institute
                 of the Government of Maharashtra. It provides technical
                 education and practical training to students in various
                 engineering disciplines.
             </p>
 
-            <p>
+            <p class="slide-right">
                 The institute focuses on developing technical knowledge,
                 professional skills and problem-solving abilities among
                 students to prepare them for the engineering industry.
             </p>
 
-            <h2>Our Vision</h2>
+            <div class="content-row zoom-in">
+                <div class="content-text">
+                    <h2 class="fade-in">Our Vision</h2>
+                    <p>
+                        To develop competent and skilled technical professionals
+                        through quality education, innovation and practical learning.
+                    </p>
+                </div>
+            </div>
 
-            <p>
-                To develop competent and skilled technical professionals
-                through quality education, innovation and practical learning.
-            </p>
+            <div class="content-row zoom-in">
+                <div class="content-text">
+                    <h2 class="fade-in">Our Mission</h2>
 
-            <h2>Our Mission</h2>
-
-            <ul>
-                <li>To provide quality technical education.</li>
-                <li>To encourage practical learning and innovation.</li>
-                <li>To develop professional and communication skills.</li>
-                <li>To prepare students for industry requirements.</li>
-            </ul>
+                    <ul>
+                        <li>To provide quality technical education.</li>
+                        <li>To encourage practical learning and innovation.</li>
+                        <li>To develop professional and communication skills.</li>
+                        <li>To prepare students for industry requirements.</li>
+                    </ul>
+                </div>
+            </div>
 
         </section>
 
     </main>
 
-    <!-- Footer -->
-    <footer class="college-footer">
+    <footer class="college-footer slide-up">
 
         <div class="footer-container">
 
@@ -115,14 +118,19 @@
         </div>
 
     </footer>
-<button id="backToTop" onclick="scrollToTop()">↑</button>
-<script>
-    function scrollToTop() {
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        });
-    }
-</script>
+
+    <button id="backToTop" onclick="scrollToTop()">
+        <span class="bounce-icon">↑</span>
+    </button>
+
+    <script>
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        }
+    </script>
+
 </body>
 </html>

@@ -1,9 +1,149 @@
-
 <!DOCTYPE html>
 <html>
 <head>
     <title>Government Polytechnic Pune</title>
     <link rel="stylesheet" href="style.css">
+
+    <style>
+
+    /* 1. FADE IN */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+
+    .fade-in {
+        animation: fadeIn 1.5s ease-in;
+    }
+
+    /* 2. SLIDE UP */
+    @keyframes slideUp {
+        from {
+            opacity: 0;
+            transform: translateY(40px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .slide-up {
+        animation: slideUp 1.2s ease-out;
+    }
+
+    /* 3. SLIDE LEFT */
+    @keyframes slideLeft {
+        from {
+            opacity: 0;
+            transform: translateX(-60px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    .slide-left {
+        animation: slideLeft 1.2s ease-out;
+    }
+
+    /* 4. SLIDE RIGHT */
+    @keyframes slideRight {
+        from {
+            opacity: 0;
+            transform: translateX(60px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    .slide-right {
+        animation: slideRight 1.2s ease-out;
+    }
+
+    /* 5. ZOOM IN */
+    @keyframes zoomIn {
+        from {
+            opacity: 0;
+            transform: scale(0.7);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    .zoom-in {
+        animation: zoomIn 1s ease-out;
+    }
+
+    /* 6. ROTATE */
+    .rotate-icon {
+        transition: transform 0.6s ease;
+    }
+
+    .rotate-icon:hover {
+        transform: rotate(360deg);
+    }
+
+    /* 7. CARD HOVER */
+    .content-row {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .content-row:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 8px 20px rgba(0, 80, 30, 0.18);
+    }
+
+    /* 8. BUTTON HOVER */
+    .contact-form button {
+        transition: background-color 0.3s ease,
+                    color 0.3s ease,
+                    transform 0.3s ease;
+    }
+
+    .contact-form button:hover {
+        background-color: #2e6847;
+        color: white;
+        transform: translateY(-3px);
+    }
+
+    /* 9. IMAGE ZOOM HOVER */
+    .image-zoom {
+        transition: transform 0.4s ease;
+    }
+
+    .image-zoom:hover {
+        transform: scale(1.08);
+    }
+
+    /* 10. CONTINUOUS BOUNCE */
+    @keyframes bounce {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-7px);
+        }
+    }
+
+    .bounce-icon {
+        display: inline-block;
+        animation-name: bounce;
+        animation-duration: 1s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+    }
+
+    </style>
 </head>
 
 <body>
@@ -11,43 +151,42 @@
 <header class="college-header">
 
     <div class="college-logo">
-        <img src="gpp logo.jpg" alt="Government Polytechnic Pune Logo">
+        <img class="rotate-icon" src="gpp logo.jpg" alt="Government Polytechnic Pune Logo">
     </div>
 
     <div class="college-title">
-    <h1>GOVERNMENT POLYTECHNIC PUNE</h1>
+        <h1>GOVERNMENT POLYTECHNIC PUNE</h1>
 
-    <p>(An Autonomous Institute of Government of Maharashtra)</p>
+        <p>(An Autonomous Institute of Government of Maharashtra)</p>
 
-    <h2>शासकीय तंत्रनिकेतन, पुणे. (महाराष्ट्र शासनाची स्वायत्त संस्था)</h2>
-</div>
-<div class="college-contact">
-    <p>
-        <span>☎</span>
-        <a href="tel:+912025559200">020-25559200</a>
-    </p>
+        <h2>शासकीय तंत्रनिकेतन, पुणे. (महाराष्ट्र शासनाची स्वायत्त संस्था)</h2>
+    </div>
 
-    <p>
-        <span>☎</span>
-        <a href="tel:+912025559201">020-25559201 (Principal)</a>
-    </p>
+    <div class="college-contact">
+        <p>
+            <span>☎</span>
+            <a href="tel:+912025559200">020-25559200</a>
+        </p>
 
-    <p>
-        <span>✉</span>
-        <a href="mailto:principal@gppune.ac.in">principal@gppune.ac.in</a>
-    </p>
-</div>
+        <p>
+            <span>☎</span>
+            <a href="tel:+912025559201">020-25559201 (Principal)</a>
+        </p>
+
+        <p>
+            <span>✉</span>
+            <a href="mailto:principal@gppune.ac.in">principal@gppune.ac.in</a>
+        </p>
+    </div>
 
 </header>
 
 <nav>
-    
     <a href="Sample.html">Home</a>
     <a href="about.html">About Us</a>
     <a href="courses.html">Courses</a>
     <a href="facilities.html">Facilities</a>
     <a href="contact.html">Contact</a>
-
 </nav>
 
 <section class="leadership-section">
@@ -108,8 +247,6 @@
 
             </div>
 
-            
-
             <div class="leadership-group" aria-hidden="true">
 
                 <div class="leader">
@@ -168,7 +305,6 @@
 
 </section>
 
-
 <main>
 
 <section class="campus-background">
@@ -180,8 +316,8 @@
 
     <div class="campus-overlay"></div>
 
-    <div class="campus-content">
-        <h1>Welcome to Government Polytechnic Pune</h1>
+    <div class="campus-content slide-up">
+        <h1 class="fade-in">Welcome to Government Polytechnic Pune</h1>
         <p>
             An Autonomous Institute of Government of Maharashtra
         </p>
@@ -189,85 +325,84 @@
 
 </section>
 
+<section id="home" class="welcome slide-up">
 
-    <section id="home" class="welcome">
-        <h2>Welcome to Government Polytechnic Pune</h2>
+    <h2 class="fade-in">Welcome to Government Polytechnic Pune</h2>
 
-        <p>
-            Welcome to GPP!
-            We provide quality technical education and help students
-            develop knowledge, practical skills and confidence for their future.
-        </p>
+    <p>
+        Welcome to GPP!
+        We provide quality technical education and help students
+        develop knowledge, practical skills and confidence for their future.
+    </p>
 
-        
+    <div class="college-slider zoom-in">
 
+        <h2>College Gallery</h2>
 
+        <div class="slider-container">
 
-<div class="college-slider">
+            <img id="slider-image" class="image-zoom"
+                 src="https://upload.wikimedia.org/wikipedia/commons/4/46/Old_building_of_Govt._Polytechnic%2C_Pune.jpg"
+                 alt="College Gallery">
 
-    <h2>College Gallery</h2>
+            <button class="prev" onclick="previousImage()">&#10094;</button>
+            <button class="next" onclick="nextImage()">&#10095;</button>
 
-    <div class="slider-container">
+        </div>
 
-        <img id="slider-image" src=""https://upload.wikimedia.org/wikipedia/commons/4/46/Old_building_of_Govt._Polytechnic%2C_Pune.jpg""
-             alt="College Gallery">
-
-        <button class="prev" onclick="previousImage()">&#10094;</button>
-        <button class="next" onclick="nextImage()">&#10095;</button>
+        <div class="slider-dots">
+            <span class="dot active" onclick="showImage(0)"></span>
+            <span class="dot" onclick="showImage(1)"></span>
+            <span class="dot" onclick="showImage(2)"></span>
+            <span class="dot" onclick="showImage(3)"></span>
+            <span class="dot" onclick="showImage(4)"></span>
+            <span class="dot" onclick="showImage(5)"></span>
+        </div>
 
     </div>
-
-    <div class="slider-dots">
-        <span class="dot active" onclick="showImage(0)"></span>
-        <span class="dot" onclick="showImage(1)"></span>
-        <span class="dot" onclick="showImage(2)"></span>
-        <span class="dot" onclick="showImage(3)"></span>
-        <span class="dot" onclick="showImage(4)"></span>
-        <span class="dot" onclick="showImage(5)"></span>
-    </div>
-
-</div>
 
 </section>
-    </section>
 
-    <section id="about">
-        <h2>About Our College</h2>
+<section id="about">
 
-        <article>
-            <h3>Our Institution</h3>
+    <h2>About Our College</h2>
 
-            <p>
-                Government Polytechnic Pune is an educational institution
-                located in Pune, Maharashtra. The college focuses on
-                technical education, practical learning and overall
-                development of students.
-            </p>
-        </article>
+    <article>
+        <h3>Our Institution</h3>
 
-        <aside class="admission">
-            <h3>Admissions Open 2026-27</h3>
-            <p>Take the first step towards a successful technical career!</p>
-        </aside>
+        <p>
+            Government Polytechnic Pune is an educational institution
+            located in Pune, Maharashtra. The college focuses on
+            technical education, practical learning and overall
+            development of students.
+        </p>
+    </article>
 
-        <details>
-            <summary>Read More About Our College</summary>
+    <aside class="admission">
+        <h3>Admissions Open 2026-27</h3>
+        <p>Take the first step towards a successful technical career!</p>
+    </aside>
 
-            <p>
-                The college provides technical education through
-                different diploma engineering programmes and
-                practical learning opportunities.
-            </p>
-        </details>
-    </section>
+    <details>
+        <summary>Read More About Our College</summary>
 
-    
+        <p>
+            The college provides technical education through
+            different diploma engineering programmes and
+            practical learning opportunities.
+        </p>
+    </details>
+
+</section>
+
 <section id="courses">
+
     <h2>Courses Offered</h2>
 
     <p>Our college offers diploma programmes in different engineering branches.</p>
 
     <table>
+
         <tr>
             <th>Sr. No.</th>
             <th>Course Name</th>
@@ -344,138 +479,171 @@
             <td>3 Years</td>
             <td>10th Pass</td>
         </tr>
+
     </table>
+
 </section>
 
+<section id="facilities">
 
-    <section id="facilities">
-        <h2>Our Facilities</h2>
+    <h2>Our Facilities</h2>
 
-        <ul class="facilities-list">
-            <li>Well-equipped Library</li>
-            <li>Computer Laboratories</li>
-            <li>Sports and Recreation Facilities</li>
-            <li>Experienced Teaching Staff</li>
-            <li>Practical Training and Workshops</li>
-        </ul>
-    </section>
+    <ul class="facilities-list">
+        <li>Well-equipped Library</li>
+        <li>Computer Laboratories</li>
+        <li>Sports and Recreation Facilities</li>
+        <li>Experienced Teaching Staff</li>
+        <li>Practical Training and Workshops</li>
+    </ul>
+
+</section>
 
 <section class="alternating-section">
 
-    <div class="content-row">
-        <img src="images/image 14.png" alt="College Campus">
-        <div class="content-text">
+    <div class="content-row zoom-in">
+
+        <img class="slide-left image-zoom"
+             src="images/image 14.png" alt="College Campus">
+
+        <div class="content-text slide-right">
             <h2>College Campus</h2>
             <p>Explore the campus infrastructure of Government Polytechnic Pune.</p>
         </div>
+
     </div>
 
     <div class="content-row reverse">
-        <img src="images/image 15.png " alt="Examination Section">
+
+        <img class="image-zoom"
+             src="images/image 15.png" alt="Examination Section">
+
         <div class="content-text">
             <h2>Examination Section</h2>
             <p>The examination section manages examinations and related academic activities.</p>
         </div>
+
     </div>
 
     <div class="content-row">
-        <img src="images/image 16.png" alt="College Library">
+
+        <img class="image-zoom"
+             src="images/image 16.png" alt="College Library">
+
         <div class="content-text">
             <h2>College Library</h2>
             <p>A space for reading, learning and academic preparation.</p>
         </div>
+
     </div>
 
     <div class="content-row reverse">
-        <img src="images/image 17.png" alt="Drawing Room">
+
+        <img class="image-zoom"
+             src="images/image 17.png" alt="Drawing Room">
+
         <div class="content-text">
             <h2>Drawing Room</h2>
             <p>A dedicated space for engineering drawing and practical learning.</p>
         </div>
+
     </div>
 
     <div class="content-row">
-        <img src="images/image 18.png" alt="College Workshop">
+
+        <img class="image-zoom"
+             src="images/image 18.png" alt="College Workshop">
+
         <div class="content-text">
             <h2>Workshop</h2>
             <p>Students gain practical experience with machines and tools.</p>
         </div>
+
     </div>
 
 </section>
 
+<section id="multimedia">
 
-    <section id="multimedia">
-        <h2>Multimedia</h2>
-   <h3>Audio Player</h3>
+    <h2>Multimedia</h2>
 
-<audio controls>
-    <source src="audio_web.mp3" type="audio/mpeg">
-    Your browser does not support audio.
-</audio>
+    <h3>Audio Player</h3>
 
-        <h3>College YouTube Video</h3>
+    <audio controls>
+        <source src="audio_web.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
 
-        <iframe
-            width="500"
-            height="300"
-            src="https://www.youtube.com/embed/wM7ht2X-QOI"
-            title="Government Polytechnic Pune Video"
-            allowfullscreen>
-        </iframe>
+    <h3>College YouTube Video</h3>
 
-    </section>
+    <iframe
+        width="500"
+        height="300"
+        src="https://www.youtube.com/embed/wM7ht2X-QOI"
+        title="Government Polytechnic Pune Video"
+        allowfullscreen>
+    </iframe>
 
-    <section id="contact">
-        <h2>Contact Us</h2>
+</section>
 
-        <div class="contact-container">
+<section id="contact">
 
-            <div class="contact-info">
-                <h3>Get in Touch</h3>
+    <h2>Contact Us</h2>
 
-                <p><b>College:</b> Government Polytechnic Pune</p>
-                <p><b>Email:</b> gpp@gmail.com</p>
-                <p><b>Location:</b> Pune, Maharashtra</p>
+    <div class="contact-container">
 
-                <p>
-                    Visit our official website:
-                    <a href="https://gppune.ac.in/" target="_blank">
-                        www.gppune.ac.in
-                    </a>
-                </p>
-            </div>
+        <div class="contact-info">
 
-            <div class="contact-form">
-                <h3>Send Us a Message</h3>
+            <h3>Get in Touch</h3>
 
-                <form>
-                    <label for="name">Full Name:</label>
-                    <input type="text" id="name" placeholder="Enter your name" required>
+            <p><b>College:</b> Government Polytechnic Pune</p>
+            <p><b>Email:</b> gpp@gmail.com</p>
+            <p><b>Location:</b> Pune, Maharashtra</p>
 
-                    <label for="email">Email Address:</label>
-                    <input type="email" id="email" placeholder="Enter your email" required>
-
-                    <label for="phone">Phone Number:</label>
-                    <input type="tel" id="phone" placeholder="Enter your phone number">
-
-                    <label for="subject">Subject:</label>
-                    <input type="text" id="subject" placeholder="Enter subject">
-
-                    <label for="message">Message:</label>
-                    <textarea id="message" rows="5" placeholder="Write your message"></textarea>
-
-                    <button type="submit">Submit</button>
-                    <button type="reset" class="reset-button">Reset</button>
-                </form>
-            </div>
+            <p>
+                Visit our official website:
+                <a href="https://gppune.ac.in/" target="_blank">
+                    www.gppune.ac.in
+                </a>
+            </p>
 
         </div>
-    </section>
-    <!-- FAQ Section -->
+
+        <div class="contact-form">
+
+            <h3>Send Us a Message</h3>
+
+            <form>
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number">
+
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" placeholder="Enter subject">
+
+                <label for="message">Message:</label>
+                <textarea id="message" rows="5" placeholder="Write your message"></textarea>
+
+                <button type="submit">Submit</button>
+                <button type="reset" class="reset-button">Reset</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
 <section id="faq" class="faq-section">
 
     <h2>Frequently Asked Questions</h2>
+
     <p class="faq-intro">
         Find answers to commonly asked questions about our college.
     </p>
@@ -526,18 +694,14 @@
 
 </section>
 
-
-
 </main>
-
-
 
 <footer class="college-footer">
 
     <div class="footer-container">
 
-        <!-- Quick Help -->
         <div class="footer-column">
+
             <h3>Quick Help</h3>
 
             <ul>
@@ -547,11 +711,11 @@
                 <li><a href="https://gppune.ac.in/privacy">Privacy Policy</a></li>
                 <li><a href="https://gppune.ac.in/sitemap.xml">Sitemap</a></li>
             </ul>
-        </div>
-        
 
-        <!-- Contact Us -->
+        </div>
+
         <div class="footer-column">
+
             <h3>Contact Us</h3>
 
             <p>
@@ -579,6 +743,7 @@
                     Pune-411016, Maharashtra, India.
                 </a>
             </p>
+
         </div>
 
     </div>
@@ -601,7 +766,6 @@ let images = [
     "images/image 11.png",
     "images/image 12.png",
     "images/image 13.jpg"
-    
 ];
 
 let currentIndex = 0;
@@ -641,17 +805,25 @@ function previousImage() {
     showImage(currentIndex);
 }
 
+showImage(0);
+
 setInterval(nextImage, 3000);
 
 </script>
-<button id="backToTop" onclick="scrollToTop()">↑</button>
+
+<button id="backToTop" onclick="scrollToTop()">
+    <span class="bounce-icon">↑</span>
+</button>
+
 <script>
-    function scrollToTop() {
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        });
-    }
+
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
 </script>
 
 </body>

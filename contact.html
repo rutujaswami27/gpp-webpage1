@@ -11,20 +11,19 @@
 
 <body>
 
-    <!-- College Header -->
-    <header class="college-header">
+    <header class="college-header slide-up">
 
         <div class="college-logo">
-            <img src="gpp logo.jpg" alt="Government Polytechnic Pune Logo">
+            <img src="gpp logo.jpg" alt="Government Polytechnic Pune Logo" class="rotate-icon">
         </div>
 
         <div class="college-title">
-            <h1>GOVERNMENT POLYTECHNIC PUNE</h1>
+            <h1 class="fade-in">GOVERNMENT POLYTECHNIC PUNE</h1>
             <p>(An Autonomous Institute of Government of Maharashtra)</p>
             <h2>शासकीय तंत्रनिकेतन, पुणे. (महाराष्ट्र शासनाची स्वायत्त संस्था)</h2>
         </div>
 
-        <div class="college-contact">
+        <div class="college-contact slide-right">
             <p>☎ <a href="tel:+912025559200">020-25559200</a></p>
             <p>☎ <a href="tel:+912025559201">020-25559201 (Principal)</a></p>
             <p>✉ <a href="mailto:principal@gppune.ac.in">principal@gppune.ac.in</a></p>
@@ -32,8 +31,7 @@
 
     </header>
 
-    <!-- Navigation -->
-    <nav>
+    <nav class="slide-up">
         <a href="Sample.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="courses.html">Courses</a>
@@ -43,36 +41,36 @@
 
     <main>
 
-        <section class="contact-page">
+        <section class="contact-page slide-up">
 
-            <h2>Let's Connect!</h2>
+            <h2 class="fade-in">Let's Connect!</h2>
 
-            <p class="contact-intro">
+            <p class="contact-intro slide-left">
                 Have questions or need assistance?
                 Connect with Government Polytechnic Pune through
                 the contact options below.
             </p>
 
-            <!-- Interactive Contact Cards -->
             <div class="contact-cards">
 
-                <a href="tel:+912025559200" class="contact-card">
-                    <span>☎</span>
+                <a href="tel:+912025559200" class="contact-card zoom-in">
+                    <span class="bounce-icon">☎</span>
                     <h3>Call Us</h3>
                     <p>020-25559200</p>
                     <small>Click to call</small>
                 </a>
 
-                <a href="mailto:principal@gppune.ac.in" class="contact-card">
-                    <span>✉</span>
+                <a href="mailto:principal@gppune.ac.in" class="contact-card zoom-in">
+                    <span class="bounce-icon">✉</span>
                     <h3>Email Us</h3>
                     <p>principal@gppune.ac.in</p>
                     <small>Click to email</small>
                 </a>
 
                 <a href="https://maps.app.goo.gl/jRwPSAnaYnF1mkpKA"
-                   target="_blank" class="contact-card">
-                    <span>📍</span>
+                   target="_blank" rel="noopener noreferrer"
+                   class="contact-card zoom-in">
+                    <span class="bounce-icon">📍</span>
                     <h3>Visit Us</h3>
                     <p>Shivajinagar, Pune</p>
                     <small>Open Google Maps</small>
@@ -80,10 +78,9 @@
 
             </div>
 
-            <!-- Enquiry Form -->
-            <div class="enquiry-section">
+            <div class="enquiry-section zoom-in">
 
-                <div class="enquiry-heading">
+                <div class="enquiry-heading fade-in">
                     <h2>Send an Enquiry</h2>
                     <p>Fill in the details below to submit your enquiry.</p>
                 </div>
@@ -92,13 +89,13 @@
 
                     <div class="form-row">
 
-                        <div class="form-group">
+                        <div class="form-group slide-left">
                             <label for="name">Full Name</label>
                             <input type="text" id="name"
                                    placeholder="Enter your full name" required>
                         </div>
 
-                        <div class="form-group">
+                        <div class="form-group slide-right">
                             <label for="email">Email Address</label>
                             <input type="email" id="email"
                                    placeholder="Enter your email" required>
@@ -108,13 +105,13 @@
 
                     <div class="form-row">
 
-                        <div class="form-group">
+                        <div class="form-group slide-left">
                             <label for="phone">Phone Number</label>
                             <input type="tel" id="phone"
                                    placeholder="Enter phone number">
                         </div>
 
-                        <div class="form-group">
+                        <div class="form-group slide-right">
                             <label for="subject">Enquiry Type</label>
                             <select id="subject" required>
                                 <option value="">Select an option</option>
@@ -128,8 +125,9 @@
 
                     </div>
 
-                    <div class="form-group">
+                    <div class="form-group slide-up">
                         <label for="message">Your Message</label>
+
                         <textarea id="message" rows="5"
                                   maxlength="500"
                                   placeholder="Write your enquiry here..."
@@ -150,12 +148,11 @@
 
             </div>
 
-            <!-- Frequently Asked Questions -->
-            <div class="faq-section">
+            <div class="faq-section slide-up">
 
-                <h2>Frequently Asked Questions</h2>
+                <h2 class="fade-in">Frequently Asked Questions</h2>
 
-                <details class="faq-item">
+                <details class="faq-item zoom-in">
                     <summary>Where is Government Polytechnic Pune located?</summary>
                     <p>
                         The institute is located at Ganeshkhind,
@@ -163,7 +160,7 @@
                     </p>
                 </details>
 
-                <details class="faq-item">
+                <details class="faq-item zoom-in">
                     <summary>How can I contact the college?</summary>
                     <p>
                         You can contact the college through
@@ -171,7 +168,7 @@
                     </p>
                 </details>
 
-                <details class="faq-item">
+                <details class="faq-item zoom-in">
                     <summary>Where can I find information about courses?</summary>
                     <p>
                         Visit the Courses page from the navigation menu
@@ -179,7 +176,7 @@
                     </p>
                 </details>
 
-                <details class="faq-item">
+                <details class="faq-item zoom-in">
                     <summary>How can I find admission information?</summary>
                     <p>
                         You can contact the institute for admission-related
@@ -193,8 +190,7 @@
 
     </main>
 
-    <!-- Footer -->
-    <footer class="college-footer">
+    <footer class="college-footer slide-up">
 
         <div class="footer-container">
 
@@ -229,7 +225,10 @@
 
     </footer>
 
-    <!-- JavaScript -->
+    <button id="backToTop" onclick="scrollToTop()">
+        <span class="bounce-icon">↑</span>
+    </button>
+
     <script>
 
         const message = document.getElementById("message");
@@ -255,20 +254,17 @@
 
         document.getElementById("enquiryForm")
             .addEventListener("reset", function () {
-
                 document.getElementById("formResponse").textContent = "";
-
             });
 
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        }
+
     </script>
-<button id="backToTop" onclick="scrollToTop()">↑</button>
-<script>
-    function scrollToTop() {
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        });
-    }
-</script>
+
 </body>
 </html>

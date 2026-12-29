@@ -11,20 +11,19 @@
 
 <body>
 
-    <!-- College Header -->
-    <header class="college-header">
+    <header class="college-header slide-up">
 
         <div class="college-logo">
-            <img src="gpp logo.jpg" alt="Government Polytechnic Pune Logo">
+            <img src="gpp logo.jpg" alt="Government Polytechnic Pune Logo" class="rotate-icon">
         </div>
 
         <div class="college-title">
-            <h1>GOVERNMENT POLYTECHNIC PUNE</h1>
+            <h1 class="fade-in">GOVERNMENT POLYTECHNIC PUNE</h1>
             <p>(An Autonomous Institute of Government of Maharashtra)</p>
             <h2>शासकीय तंत्रनिकेतन, पुणे. (महाराष्ट्र शासनाची स्वायत्त संस्था)</h2>
         </div>
 
-        <div class="college-contact">
+        <div class="college-contact slide-right">
             <p>☎ <a href="tel:+912025559200">020-25559200</a></p>
             <p>☎ <a href="tel:+912025559201">020-25559201 (Principal)</a></p>
             <p>✉ <a href="mailto:principal@gppune.ac.in">principal@gppune.ac.in</a></p>
@@ -32,8 +31,7 @@
 
     </header>
 
-    <!-- Navigation -->
-    <nav>
+    <nav class="slide-up">
         <a href="Sample.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="courses.html">Courses</a>
@@ -43,39 +41,43 @@
 
     <main>
 
-        <!-- Courses Section -->
-        <section id="courses">
+        <section id="courses" class="slide-up">
 
-            <h2>Courses Offered</h2>
+            <h2 class="fade-in">Courses Offered</h2>
 
-            <p>Our college offers diploma programmes in different engineering branches.</p>
+            <p class="slide-left">
+                Our college offers diploma programmes in different engineering branches.
+            </p>
 
-            <table>
-                <tr>
-                    <th>Sr. No.</th>
-                    <th>Course Name</th>
-                    <th>Duration</th>
-                    <th>Eligibility</th>
-                </tr>
+            <div class="course-table-container zoom-in">
 
-                <tr><td>1</td><td>Computer Engineering</td><td>3 Years</td><td>10th Pass</td></tr>
-                <tr><td>2</td><td>Mechanical Engineering</td><td>3 Years</td><td>10th Pass</td></tr>
-                <tr><td>3</td><td>Civil Engineering</td><td>3 Years</td><td>10th Pass</td></tr>
-                <tr><td>4</td><td>Electrical Engineering</td><td>3 Years</td><td>10th Pass</td></tr>
-                <tr><td>5</td><td>Information Technology</td><td>3 Years</td><td>10th Pass</td></tr>
-                <tr><td>6</td><td>Metallurgy</td><td>3 Years</td><td>10th Pass</td></tr>
-                <tr><td>7</td><td>Electronics and Telecommunication Engineering</td><td>3 Years</td><td>10th Pass</td></tr>
-                <tr><td>8</td><td>Dress Designing and Garment Manufacturing</td><td>3 Years</td><td>10th Pass</td></tr>
-                <tr><td>9</td><td>Applied Mechanics</td><td>3 Years</td><td>10th Pass</td></tr>
-                <tr><td>10</td><td>Science and Humanities</td><td>3 Years</td><td>10th Pass</td></tr>
-            </table>
+                <table>
+                    <tr>
+                        <th>Sr. No.</th>
+                        <th>Course Name</th>
+                        <th>Duration</th>
+                        <th>Eligibility</th>
+                    </tr>
+
+                    <tr><td>1</td><td>Computer Engineering</td><td>3 Years</td><td>10th Pass</td></tr>
+                    <tr><td>2</td><td>Mechanical Engineering</td><td>3 Years</td><td>10th Pass</td></tr>
+                    <tr><td>3</td><td>Civil Engineering</td><td>3 Years</td><td>10th Pass</td></tr>
+                    <tr><td>4</td><td>Electrical Engineering</td><td>3 Years</td><td>10th Pass</td></tr>
+                    <tr><td>5</td><td>Information Technology</td><td>3 Years</td><td>10th Pass</td></tr>
+                    <tr><td>6</td><td>Metallurgy</td><td>3 Years</td><td>10th Pass</td></tr>
+                    <tr><td>7</td><td>Electronics and Telecommunication Engineering</td><td>3 Years</td><td>10th Pass</td></tr>
+                    <tr><td>8</td><td>Dress Designing and Garment Manufacturing</td><td>3 Years</td><td>10th Pass</td></tr>
+                    <tr><td>9</td><td>Applied Mechanics</td><td>3 Years</td><td>10th Pass</td></tr>
+                    <tr><td>10</td><td>Science and Humanities</td><td>3 Years</td><td>10th Pass</td></tr>
+                </table>
+
+            </div>
 
         </section>
 
     </main>
 
-    <!-- Footer -->
-    <footer class="college-footer">
+    <footer class="college-footer slide-up">
 
         <div class="footer-container">
 
@@ -95,7 +97,10 @@
                 <p>☎ 020-25559200</p>
                 <p>☎ 020-25559201 (Principal)</p>
                 <p>✉ principal@gppune.ac.in</p>
-                <p>📍 Government Polytechnic Pune, Ganeshkhind, University Road, Shivajinagar, Pune-411016.</p>
+                <p>
+                    📍 Government Polytechnic Pune, Ganeshkhind,
+                    University Road, Shivajinagar, Pune-411016.
+                </p>
             </div>
 
         </div>
@@ -105,14 +110,19 @@
         </div>
 
     </footer>
-<button id="backToTop" onclick="scrollToTop()">↑</button>
-<script>
-    function scrollToTop() {
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        });
-    }
-</script>
+
+    <button id="backToTop" onclick="scrollToTop()">
+        <span class="bounce-icon">↑</span>
+    </button>
+
+    <script>
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        }
+    </script>
+
 </body>
 </html>
