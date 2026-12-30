@@ -1495,3 +1495,143 @@ iframe {
     transform: translateX(5px);
     box-shadow: 0 5px 14px rgba(0, 0, 0, 0.10);
 }
+
+
+body {
+    background: linear-gradient(135deg, #f1f8f3, #e3f2e8, #f7fbf8);
+    color: #26382d;
+    line-height: 1.6;
+}
+
+.college-header {
+    background: linear-gradient(110deg, #123d2a, #176b45, #239b62);
+    box-shadow: 0 5px 15px rgba(0, 60, 30, 0.2);
+}
+
+nav {
+    background: linear-gradient(90deg, #123d2a, #205d3d);
+}
+
+nav a {
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: linear-gradient(135deg, #55a875, #b8e6c5);
+    color: #123d2a;
+    transform: translateY(-3px);
+}
+
+section {
+    background: linear-gradient(145deg, #ffffff, #f0f8f2);
+    border: 1px solid #d5e8da;
+    border-radius: 12px;
+    box-shadow: 0 5px 16px rgba(20, 80, 40, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    box-shadow: 0 9px 22px rgba(20, 80, 40, 0.13);
+}
+
+.welcome {
+    background: radial-gradient(circle at top, #ffffff, #e4f5e9);
+}
+
+.admission {
+    background: linear-gradient(120deg, #d8f3dc, #b7e4c7, #e8f5e9);
+    border-left: 5px solid #176b45;
+    border-radius: 8px;
+}
+
+.content-row {
+    background: linear-gradient(135deg, #ffffff, #edf7ef);
+    border: 1px solid #d5e8da;
+    box-shadow: 0 4px 12px rgba(20, 80, 40, 0.08);
+}
+
+.facility-card {
+    background: linear-gradient(145deg, #ffffff, #e8f5e9);
+    border: 1px solid #b8d8c0;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.facility-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 22px rgba(20, 80, 40, 0.16);
+}
+
+.contact-card {
+    background: linear-gradient(145deg, #ffffff, #e3f2e8);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(20, 80, 40, 0.08);
+}
+
+.enquiry-section {
+    background: linear-gradient(135deg, #f1f8f3, #ffffff);
+    border-radius: 12px;
+}
+
+button,
+#backToTop {
+    background: linear-gradient(135deg, #176b45, #239b62);
+    border-radius: 7px;
+    transition: all 0.3s ease;
+}
+
+button:hover,
+#backToTop:hover {
+    background: linear-gradient(135deg, #239b62, #12452d);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 60, 30, 0.2);
+}
+
+th {
+    background: linear-gradient(90deg, #123d2a, #239b62);
+}
+
+.faq-item {
+    background: linear-gradient(135deg, #ffffff, #edf7ef);
+    border-radius: 9px;
+    transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 14px rgba(0, 60, 30, 0.12);
+}
+
+.college-footer {
+    background: linear-gradient(110deg, #102f22, #176b45, #123d2a);
+}
+
+@media screen and (max-width: 768px) {
+    section {
+        margin: 12px;
+        padding: 15px;
+    }
+
+    .college-header {
+        padding: 20px 10px;
+    }
+
+    .facility-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .facility-container {
+        grid-template-columns: 1fr;
+    }
+
+    .content-row img {
+        width: 100%;
+    }
+
+    .campus-background {
+        height: 350px;
+    }
+}
