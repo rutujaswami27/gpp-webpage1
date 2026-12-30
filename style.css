@@ -1,8 +1,3 @@
-
-/* =====================================
-   GENERAL STYLING
-===================================== */
-
 * {
     box-sizing: border-box;
 }
@@ -22,11 +17,6 @@ section {
 h2 {
     color: darkgreen;
 }
-
-
-/* =====================================
-   HEADER
-===================================== */
 
 .college-header {
     display: flex;
@@ -107,11 +97,6 @@ h2 {
     text-decoration: underline;
 }
 
-
-/* =====================================
-   NAVIGATION BAR
-===================================== */
-
 nav {
     background-color: #123d2a;
     display: flex;
@@ -140,11 +125,6 @@ nav a:hover {
     background-color: #2e6847;
     color: #d9f2df;
 }
-
-
-/* =====================================
-   LEADERSHIP MARQUEE
-===================================== */
 
 .leadership-section {
     background-color: white;
@@ -213,11 +193,6 @@ nav a:hover {
     animation-play-state: paused;
 }
 
-
-/* =====================================
-   CAMPUS BACKGROUND VIDEO
-===================================== */
-
 .campus-background {
     position: relative;
     width: 100%;
@@ -269,11 +244,6 @@ nav a:hover {
     font-size: 18px;
 }
 
-
-/* =====================================
-   WELCOME SECTION
-===================================== */
-
 .welcome {
     text-align: center;
 }
@@ -282,11 +252,6 @@ nav a:hover {
     width: 60%;
     height: auto;
 }
-
-
-/* =====================================
-   COLLEGE GALLERY
-===================================== */
 
 .college-slider {
     text-align: center;
@@ -365,20 +330,10 @@ nav a:hover {
     background-color: darkgreen;
 }
 
-
-/* =====================================
-   ABOUT AND ADMISSION
-===================================== */
-
 .admission {
     background-color: lightgreen;
     padding: 10px;
 }
-
-
-/* =====================================
-   COURSES TABLE
-===================================== */
 
 table {
     width: 100%;
@@ -397,19 +352,9 @@ td {
     text-align: center;
 }
 
-
-/* =====================================
-   FACILITIES
-===================================== */
-
 .facilities-list {
     line-height: 2;
 }
-
-
-/* =====================================
-   ALTERNATING CAMPUS SECTIONS
-===================================== */
 
 .alternating-section {
     padding: 30px 8%;
@@ -452,11 +397,6 @@ td {
     line-height: 1.6;
 }
 
-
-/* =====================================
-   CONTACT SECTION
-===================================== */
-
 .contact-container {
     display: flex;
     gap: 20px;
@@ -494,11 +434,6 @@ button {
     background-color: gray;
 }
 
-
-/* =====================================
-   FIGURES AND DETAILS
-===================================== */
-
 figure {
     text-align: center;
 }
@@ -519,11 +454,6 @@ summary {
     cursor: pointer;
 }
 
-
-/* =====================================
-   MULTIMEDIA
-===================================== */
-
 audio {
     margin: 10px 0;
 }
@@ -532,11 +462,6 @@ iframe {
     max-width: 100%;
     margin: 10px 0;
 }
-
-
-/* =====================================
-   PROFESSIONAL COLLEGE FOOTER
-===================================== */
 
 .college-footer {
     background-color: #123d2a;
@@ -604,11 +529,6 @@ iframe {
     margin: 0;
     color: #d5e0d8;
 }
-
-
-/* =====================================
-   FAQ SECTION
-===================================== */
 
 .faq-section {
     margin: 20px;
@@ -715,11 +635,6 @@ iframe {
     line-height: 1.9;
 }
 
-
-/* =====================================
-   ABOUT US PAGE
-===================================== */
-
 .about-page {
     background-color: white;
     margin: 30px auto;
@@ -754,11 +669,6 @@ iframe {
 .about-page ul {
     padding-left: 30px;
 }
-
-
-/* =====================================
-   INTERACTIVE FACILITIES PAGE
-===================================== */
 
 .facilities-page {
     max-width: 1200px;
@@ -862,11 +772,6 @@ iframe {
         transform: translateY(0);
     }
 }
-
-
-/* =====================================
-   INTERACTIVE CONTACT PAGE
-===================================== */
 
 .contact-page {
     max-width: 1200px;
@@ -1024,11 +929,6 @@ iframe {
     margin-top: 15px;
 }
 
-
-/* =====================================
-   BACK TO TOP BUTTON
-===================================== */
-
 #backToTop {
     position: fixed;
     bottom: 25px;
@@ -1050,13 +950,6 @@ iframe {
     background-color: #2e6847;
 }
 
-
-/* =====================================
-   10 ANIMATION AND HOVER EFFECTS
-===================================== */
-
-/* 1. FADE IN */
-
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -1069,9 +962,6 @@ iframe {
 .fade-in {
     animation: fadeIn 2s ease-in;
 }
-
-
-/* 2. SLIDE UP */
 
 @keyframes slideUp {
     from {
@@ -1088,9 +978,6 @@ iframe {
     animation: slideUp 1.5s ease-out;
 }
 
-
-/* 3. SLIDE LEFT */
-
 @keyframes slideLeft {
     from {
         opacity: 0;
@@ -1105,9 +992,6 @@ iframe {
 .slide-left {
     animation: slideLeft 1.5s ease-out;
 }
-
-
-/* 4. SLIDE RIGHT */
 
 @keyframes slideRight {
     from {
@@ -1124,9 +1008,6 @@ iframe {
     animation: slideRight 1.5s ease-out;
 }
 
-
-/* 5. ZOOM IN */
-
 @keyframes zoomIn {
     from {
         opacity: 0;
@@ -1142,9 +1023,6 @@ iframe {
     animation: zoomIn 1.5s ease-out;
 }
 
-
-/* 6. LOGO ROTATION */
-
 .rotate-icon {
     transition: transform 0.8s ease;
 }
@@ -1152,9 +1030,6 @@ iframe {
 .rotate-icon:hover {
     transform: rotate(360deg);
 }
-
-
-/* 7. CARD HOVER */
 
 .content-row {
     transition: transform 0.4s ease, box-shadow 0.4s ease;
@@ -1164,9 +1039,6 @@ iframe {
     transform: translateY(-10px);
     box-shadow: 0 12px 25px rgba(0, 80, 30, 0.22);
 }
-
-
-/* 8. BUTTON HOVER */
 
 .contact-form button {
     transition: all 0.3s ease;
@@ -1178,9 +1050,6 @@ iframe {
     transform: translateY(-5px) scale(1.05);
 }
 
-
-/* 9. IMAGE ZOOM */
-
 .image-zoom {
     transition: transform 0.5s ease;
 }
@@ -1188,9 +1057,6 @@ iframe {
 .image-zoom:hover {
     transform: scale(1.08);
 }
-
-
-/* 10. CONTINUOUS BOUNCE */
 
 @keyframes bounce {
     0%, 100% {
@@ -1207,13 +1073,7 @@ iframe {
     animation: bounce 1s infinite ease-in-out;
 }
 
-
-/* =====================================
-   RESPONSIVE DESIGN
-===================================== */
-
 @media screen and (max-width: 768px) {
-
     nav {
         flex-wrap: wrap;
         gap: 5px;
@@ -1356,9 +1216,7 @@ iframe {
     }
 }
 
-
 @media screen and (max-width: 500px) {
-
     nav a {
         display: inline-block;
         margin: 5px;
@@ -1368,6 +1226,7 @@ iframe {
         grid-template-columns: 1fr;
     }
 }
+
 .course-table-container {
     transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
@@ -1376,8 +1235,6 @@ iframe {
     transform: translateY(-5px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
-
-/* FACILITIES PAGE ANIMATIONS */
 
 .facility-card {
     transition: transform 0.4s ease,
@@ -1432,8 +1289,6 @@ iframe {
         transform: translateY(0);
     }
 }
-
-/* CONTACT PAGE ANIMATIONS */
 
 .contact-card {
     transition: transform 0.4s ease,
@@ -1495,7 +1350,6 @@ iframe {
     transform: translateX(5px);
     box-shadow: 0 5px 14px rgba(0, 0, 0, 0.10);
 }
-
 
 body {
     background: linear-gradient(135deg, #f1f8f3, #e3f2e8, #f7fbf8);
